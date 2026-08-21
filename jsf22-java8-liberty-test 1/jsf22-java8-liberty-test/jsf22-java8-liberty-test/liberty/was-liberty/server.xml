@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<server description="WAS Liberty JSF 2.2 Java 8 Compatibility Test">
+
+    <featureManager>
+        <feature>faces-4.0</feature>
+        <feature>cdi-4.0</feature>
+        <feature>localConnector-1.0</feature>
+    </featureManager>
+
+    <httpEndpoint
+        id="defaultHttpEndpoint"
+        host="*"
+        httpPort="9080"
+        httpsPort="9443" />
+
+    <webApplication
+        id="jsf22-java8-liberty-test"
+        location="jsf22-java8-liberty-test.war"
+        contextRoot="/jsf22" />
+
+</server>

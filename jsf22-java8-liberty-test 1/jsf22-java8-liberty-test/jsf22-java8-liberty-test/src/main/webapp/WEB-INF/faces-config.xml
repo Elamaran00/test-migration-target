@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<faces-config xmlns="https://jakarta.ee/xml/ns/jakartaee"
+              xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-facesconfig_4_0.xsd"
+              version="4.0">
+
+    <!--
+        No explicit managed-bean entries are required: HelloBean is discovered
+        via CDI using @Named + @RequestScoped (see beans.xml and HelloBean.java).
+        This file is present to make the JSF 2.2 application configuration
+        explicit and to leave a place for future navigation rules / converters
+        if the test application grows.
+    -->
+
+    <application>
+        <default-render-kit-id>HTML_BASIC</default-render-kit-id>
+    </application>
+
+</faces-config>
